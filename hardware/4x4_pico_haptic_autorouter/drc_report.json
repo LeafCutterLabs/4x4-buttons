@@ -1,0 +1,2663 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T14:54:50",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "4x4_pico_haptic.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "64933d0e-7826-4d2d-9fca-666ffda50c53"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "64933d0e-7826-4d2d-9fca-666ffda50c53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 38.25
+                    },
+                    "uuid": "718ebec6-0dbf-486e-8611-4c9f5028eba1"
+                },
+                {
+                    "description": "Pad 2 [GND] of SW7 on F.Cu",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 41.325
+                    },
+                    "uuid": "01b4ebab-f51a-43f9-bb11-8b77404e8ae3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "64933d0e-7826-4d2d-9fca-666ffda50c53"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "64933d0e-7826-4d2d-9fca-666ffda50c53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of SW8 on F.Cu",
+                    "pos": {
+                        "x": 87.5,
+                        "y": 41.325
+                    },
+                    "uuid": "6604d1d7-76c5-4a88-b5d7-0b59960d48b9"
+                },
+                {
+                    "description": "Pad 1 [GND] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 38.25
+                    },
+                    "uuid": "3f367e92-84b9-4281-8466-2015bb433561"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "64933d0e-7826-4d2d-9fca-666ffda50c53"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 0.3,
+                        "y": 0.3
+                    },
+                    "uuid": "64933d0e-7826-4d2d-9fca-666ffda50c53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.8629 mm",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 65.0
+                    },
+                    "uuid": "5e214133-0a17-40d2-84da-003355a49ee7"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 18.7500 mm",
+                    "pos": {
+                        "x": 38.25,
+                        "y": 65.75
+                    },
+                    "uuid": "9a748a23-bbdd-422a-86f5-4af1be2d2fa7"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.8629 mm",
+                    "pos": {
+                        "x": 12.5,
+                        "y": 65.0
+                    },
+                    "uuid": "d147dc55-23e7-4634-859f-be166d827fc7"
+                },
+                {
+                    "description": "Track [+5V] on B.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 65.75
+                    },
+                    "uuid": "eb116111-0faa-4bd8-8c7b-a93f8695123d"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [+5V] on B.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 34.25
+                    },
+                    "uuid": "547f364d-a3c0-418b-98c1-ba5ded08e2bb"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.8629 mm",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 35.0
+                    },
+                    "uuid": "dac5e153-d96a-4d4a-8bbb-ff900ccf0081"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [+5V] on B.Cu, length 4.2500 mm",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 65.75
+                    },
+                    "uuid": "15ab4cb6-270d-49a4-9cf4-5e4663d914e8"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.8629 mm",
+                    "pos": {
+                        "x": 87.5,
+                        "y": 65.0
+                    },
+                    "uuid": "a85894b7-5e3f-4c09-bd99-4dfdc0516608"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [+5V] on B.Cu, length 1.2500 mm",
+                    "pos": {
+                        "x": 63.25,
+                        "y": 65.75
+                    },
+                    "uuid": "0d47f709-37c2-4b68-b3ed-c3af8280ce2b"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.8629 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 65.0
+                    },
+                    "uuid": "336b6acf-9b43-4457-80a4-0a6f93cee31d"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED12 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.8,
+                        "y": 62.5
+                    },
+                    "uuid": "7785f128-760f-4496-8463-01f7cd7537dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc of LED8 on Edge.Cuts",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 36.7996
+                    },
+                    "uuid": "0be77bd2-b0ce-4b3d-bfc4-694ba4557359"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED16 on Edge.Cuts",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 87.5
+                    },
+                    "uuid": "9ddcd2d6-14d5-4a83-b53f-bf4ce7cf2bcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED14 on Edge.Cuts",
+                    "pos": {
+                        "x": 60.8,
+                        "y": 87.5
+                    },
+                    "uuid": "d37c7423-8fdd-4a4f-a6da-b97c8f1969f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED1 on Edge.Cuts",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 12.5
+                    },
+                    "uuid": "ce74cf01-aeec-4662-8397-2c5bbe17d04b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED2 on Edge.Cuts",
+                    "pos": {
+                        "x": 35.8,
+                        "y": 12.5
+                    },
+                    "uuid": "52ac241d-c72c-4259-9f8e-fd5651740930"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED9 on Edge.Cuts",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 62.5
+                    },
+                    "uuid": "d14f7180-4cea-4fe1-a7eb-59c6f6fa2fa3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED13 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.8,
+                        "y": 87.5
+                    },
+                    "uuid": "fb6600f6-ecf9-44b1-88b5-0476f612b572"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED3 on Edge.Cuts",
+                    "pos": {
+                        "x": 64.2,
+                        "y": 12.5
+                    },
+                    "uuid": "4f5cf7aa-ea2e-4035-b5d6-ec3efb9767d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED7 on Edge.Cuts",
+                    "pos": {
+                        "x": 39.2,
+                        "y": 37.5
+                    },
+                    "uuid": "42d48ad5-57ac-455c-b4fb-d853399d643e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED11 on Edge.Cuts",
+                    "pos": {
+                        "x": 60.8,
+                        "y": 62.5
+                    },
+                    "uuid": "1b8ed608-6d6e-4096-942d-73366878bac1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc of LED6 on Edge.Cuts",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 36.7996
+                    },
+                    "uuid": "e86df0fc-a228-4307-9791-5d61c42541d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc of LED5 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 36.7996
+                    },
+                    "uuid": "9f4b89f0-6a0a-45b4-a676-bd0517ab8818"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED15 on Edge.Cuts",
+                    "pos": {
+                        "x": 39.2,
+                        "y": 87.5
+                    },
+                    "uuid": "c890d6d1-4a6d-4e69-be77-788e35d538d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED4 on Edge.Cuts",
+                    "pos": {
+                        "x": 89.2,
+                        "y": 12.5
+                    },
+                    "uuid": "e6de7d65-b404-4c2e-ba01-6294e287b38f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of LED10 on Edge.Cuts",
+                    "pos": {
+                        "x": 39.2,
+                        "y": 62.5
+                    },
+                    "uuid": "89c06b8c-66e0-4342-9f9d-e58cc5f82132"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of J1 (OUT-)",
+                    "pos": {
+                        "x": 73.5,
+                        "y": 46.4
+                    },
+                    "uuid": "829915bc-2494-464b-81af-6757e3f84349"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of J1 (OUT+)",
+                    "pos": {
+                        "x": 73.5,
+                        "y": 53.6
+                    },
+                    "uuid": "59dce7ad-c45e-4081-881d-5a5e4df2b2b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C2 on B.Silkscreen",
+                    "pos": {
+                        "x": 58.64,
+                        "y": 53.607836
+                    },
+                    "uuid": "548ee1b7-5f35-474d-ad44-3c8ca0b19635"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Q1 on B.Silkscreen",
+                    "pos": {
+                        "x": 56.26,
+                        "y": 53.94
+                    },
+                    "uuid": "1e98bf5e-4167-4738-989f-d81a20788c98"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Q1 on B.Silkscreen",
+                    "pos": {
+                        "x": 54.74,
+                        "y": 54.11
+                    },
+                    "uuid": "3fa43ead-65c0-48a1-b2fb-4680b4d5d216"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of Q1 on B.Silkscreen",
+                    "pos": {
+                        "x": 54.2,
+                        "y": 54.88
+                    },
+                    "uuid": "253debe5-d84f-41e2-8d93-eacf0b6610ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R2 on B.Silkscreen",
+                    "pos": {
+                        "x": 55.346359,
+                        "y": 48.38
+                    },
+                    "uuid": "c33773a8-2dba-4a5e-952d-68382603352c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R2 on B.Silkscreen",
+                    "pos": {
+                        "x": 55.346359,
+                        "y": 47.62
+                    },
+                    "uuid": "2ef6ede5-6e6c-427b-9e80-93f8a2732540"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R3 on B.Silkscreen",
+                    "pos": {
+                        "x": 55.346359,
+                        "y": 50.88
+                    },
+                    "uuid": "15aef64c-4d19-4153-8547-84ab8838341d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R3 on B.Silkscreen",
+                    "pos": {
+                        "x": 55.346359,
+                        "y": 50.12
+                    },
+                    "uuid": "7fe53cbd-2171-4419-834c-3fc0c8052fee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of H3 on B.Silkscreen",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 75.0
+                    },
+                    "uuid": "8a4b7ae6-d792-4ece-a9fd-e3ce88f55203"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of H2 on B.Silkscreen",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 25.0
+                    },
+                    "uuid": "66bf2863-c0bc-46e4-a120-20e8d36ae954"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C19 on B.Silkscreen",
+                    "pos": {
+                        "x": 69.51,
+                        "y": 46.64058
+                    },
+                    "uuid": "25bfb1d6-9a10-4ee3-9023-0f5e627591a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of H1 on B.Silkscreen",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 25.0
+                    },
+                    "uuid": "c3bb397d-91d1-421a-a503-09253aef0b23"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C20 on B.Silkscreen",
+                    "pos": {
+                        "x": 64.35942,
+                        "y": 57.01
+                    },
+                    "uuid": "5a00830f-be3d-4cce-aeea-6021f11c972f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C3 on B.Silkscreen",
+                    "pos": {
+                        "x": 68.64,
+                        "y": 53.607836
+                    },
+                    "uuid": "6591e228-e15a-4932-82dd-d40fc23fdf90"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of H4 on B.Silkscreen",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 75.0
+                    },
+                    "uuid": "854016ac-9c70-4c5c-8487-654cf0f9dfcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C2 on B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 53.02
+                    },
+                    "uuid": "8cc3d9d8-1a1f-46df-9f1f-a197d8e2547c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(U2-REG)] of C2 on B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 53.98
+                    },
+                    "uuid": "bfd13fbb-9e5e-4f28-b315-068068b2c5d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_01] of R1 on B.Cu",
+                    "pos": {
+                        "x": 59.49,
+                        "y": 56.5
+                    },
+                    "uuid": "f0cdf5e6-70ce-40cf-8811-8a4a8c8ed18e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [/LED_DIN_01] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 56.4375,
+                        "y": 54.5
+                    },
+                    "uuid": "31326eb5-d091-4d4d-ba95-437ce83eedab"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DATA_3V3] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 54.5625,
+                        "y": 53.55
+                    },
+                    "uuid": "d2246bc2-0e7b-4f92-b24c-fc6a8b928a94"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 54.5625,
+                        "y": 55.45
+                    },
+                    "uuid": "369bbf25-4078-4758-b69c-70d9bb626728"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/I2C_SDA] of R2 on B.Cu",
+                    "pos": {
+                        "x": 56.01,
+                        "y": 48.0
+                    },
+                    "uuid": "6153176f-be92-41c8-b8fa-bf86c912e12f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/I2C_SCL] of R3 on B.Cu",
+                    "pos": {
+                        "x": 56.01,
+                        "y": 50.5
+                    },
+                    "uuid": "2a81708c-955c-4e7a-81e4-367de8a2517d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of R3 on B.Cu",
+                    "pos": {
+                        "x": 54.99,
+                        "y": 50.5
+                    },
+                    "uuid": "219d28bb-9ea6-441a-bc9f-c34af4e1c1b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C109 on B.Cu",
+                    "pos": {
+                        "x": 12.98,
+                        "y": 66.8
+                    },
+                    "uuid": "387d3003-0eb7-4a41-947f-1c69adb2e782"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C109 on B.Cu",
+                    "pos": {
+                        "x": 12.02,
+                        "y": 66.8
+                    },
+                    "uuid": "3af42060-b31f-48fa-bfaa-0b4927a66cb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 63.25
+                    },
+                    "uuid": "ecc06145-e5f3-499b-9992-833d0fd01bc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_10] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 61.75
+                    },
+                    "uuid": "f129f9ef-0baa-4567-a39b-1d2a21afd743"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 61.75
+                    },
+                    "uuid": "3d0e98cb-1bf4-48c0-833f-85c1ff612284"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_09] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 63.25
+                    },
+                    "uuid": "f5729687-f070-4312-83ab-514380d6071b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_16] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 86.75
+                    },
+                    "uuid": "e9ad0ec3-356e-4169-9196-bf9803053b17"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 88.25
+                    },
+                    "uuid": "b2448c56-8e61-4b85-8e9a-c2f311dc3ee6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 86.75
+                    },
+                    "uuid": "dd4addaf-0163-4d6d-a166-f1ce359a9979"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [unconnected-(LED16-DOUT-Pad4)] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 88.25
+                    },
+                    "uuid": "39f6c529-47f9-4e9d-8978-28796a656d76"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C116 on B.Cu",
+                    "pos": {
+                        "x": 12.98,
+                        "y": 91.8
+                    },
+                    "uuid": "9b21432a-144e-4cfe-9bee-d8f11a4aabc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C116 on B.Cu",
+                    "pos": {
+                        "x": 12.02,
+                        "y": 91.8
+                    },
+                    "uuid": "f2dd12a1-e5a8-42d9-a04c-3e2645f3aaa7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_01] of R1 on B.Cu",
+                    "pos": {
+                        "x": 59.49,
+                        "y": 56.5
+                    },
+                    "uuid": "f0cdf5e6-70ce-40cf-8811-8a4a8c8ed18e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 86.75
+                    },
+                    "uuid": "fbf75722-2942-4b45-8c94-9337011490de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_15] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 88.25
+                    },
+                    "uuid": "158564f6-9817-4d84-9c9e-b6c05db4931b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 86.75
+                    },
+                    "uuid": "a448826e-28d1-4ee5-b32d-6d2a9fbb51ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_16] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 88.25
+                    },
+                    "uuid": "d1dc497f-0739-4db8-a2e8-5ef1450c17ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C110 on B.Cu",
+                    "pos": {
+                        "x": 37.02,
+                        "y": 66.8
+                    },
+                    "uuid": "863322d5-5cc7-4d40-ab78-9145dee27e8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C110 on B.Cu",
+                    "pos": {
+                        "x": 37.98,
+                        "y": 66.8
+                    },
+                    "uuid": "31084745-15dd-4a83-9e51-1454d643087b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 63.25
+                    },
+                    "uuid": "b0f6825c-aeda-457e-817e-083d226ca570"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_11] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 61.75
+                    },
+                    "uuid": "502740b2-ae4a-4e15-bffd-ce33f9893861"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 61.75
+                    },
+                    "uuid": "ee6f491a-4693-4cc7-b212-ff8dea917ae7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_10] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 63.25
+                    },
+                    "uuid": "375ea978-cd69-4c0f-903f-e36cfbe53f9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H3",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 75.0
+                    },
+                    "uuid": "d17fcd80-051f-4338-b342-3cc3fd250997"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C115 on B.Cu",
+                    "pos": {
+                        "x": 37.98,
+                        "y": 91.8
+                    },
+                    "uuid": "d6fbd135-c8b4-4696-b165-7712cb5f20e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C115 on B.Cu",
+                    "pos": {
+                        "x": 37.02,
+                        "y": 91.8
+                    },
+                    "uuid": "1f04cda1-463d-4a5e-baad-f3d12761505e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 88.25
+                    },
+                    "uuid": "4d8a5800-d2f1-4ab8-86c3-e48846c72ce9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_15] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 86.75
+                    },
+                    "uuid": "1860ea13-26c8-4e83-974b-af432594c764"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_08] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 36.75
+                    },
+                    "uuid": "fdce014a-f058-4304-a29d-f5dc80a7b2b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 38.25
+                    },
+                    "uuid": "25009646-f00b-4cc4-a77f-ec4957a78b16"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 36.75
+                    },
+                    "uuid": "d4ef519b-666b-4e32-8306-18c1310d328b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_09] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 38.25
+                    },
+                    "uuid": "eb61a596-b6cd-46cc-8713-ea8b5511d80e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 61.75
+                    },
+                    "uuid": "dbd99a78-0c8a-47e0-894e-fecc688b5832"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_12] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 63.25
+                    },
+                    "uuid": "55fc0929-aa2b-469f-9634-e4b2b17fff74"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H2",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 25.0
+                    },
+                    "uuid": "aab56677-06e6-41c4-a766-f4447e874af4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C103 on B.Cu",
+                    "pos": {
+                        "x": 62.98,
+                        "y": 8.199999
+                    },
+                    "uuid": "ff074c2f-9178-4daf-aa17-6932c6d4836f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C103 on B.Cu",
+                    "pos": {
+                        "x": 62.02,
+                        "y": 8.199999
+                    },
+                    "uuid": "f4c6a589-54fe-47fa-80ec-37925430bbca"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_04] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 11.75
+                    },
+                    "uuid": "2c0f18d5-533f-4e75-8b1d-6f9a1f91181c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 13.25
+                    },
+                    "uuid": "a52f9d0f-834e-45bb-af77-acce78c94fc9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 11.75
+                    },
+                    "uuid": "c22fcfc0-dc55-4b55-a845-30352136d4c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_03] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 13.25
+                    },
+                    "uuid": "4d06481b-3ffa-46bc-8625-a175ee82716a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C106 on B.Cu",
+                    "pos": {
+                        "x": 62.98,
+                        "y": 33.2
+                    },
+                    "uuid": "2571e6d4-f9a4-4be4-bb74-283dfb39084c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C106 on B.Cu",
+                    "pos": {
+                        "x": 62.02,
+                        "y": 33.2
+                    },
+                    "uuid": "0de3f766-4560-426d-bced-52ed56f14dee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_06] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 36.75
+                    },
+                    "uuid": "61bc328b-43fc-4cb9-9d0a-3a21003123f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 38.25
+                    },
+                    "uuid": "718ebec6-0dbf-486e-8611-4c9f5028eba1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 36.75
+                    },
+                    "uuid": "bcb1657f-66f0-4444-80e2-26d2b4fc128c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_07] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 38.25
+                    },
+                    "uuid": "2abfa08a-7971-43e7-8b53-a221c0d53efa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C104 on B.Cu",
+                    "pos": {
+                        "x": 87.98,
+                        "y": 8.199999
+                    },
+                    "uuid": "e5252069-e905-4891-b58f-ec65ee3f4f6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C104 on B.Cu",
+                    "pos": {
+                        "x": 87.02,
+                        "y": 8.199999
+                    },
+                    "uuid": "74e18dcf-fa3d-4968-8d0d-a91e3ed02a70"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_05] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 11.75
+                    },
+                    "uuid": "ccbf8975-e0b3-4360-8ceb-43445a3ce1a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 13.25
+                    },
+                    "uuid": "1430b383-1634-44da-be80-1468e0c90745"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 11.75
+                    },
+                    "uuid": "b6d5a5c8-4c5b-4829-8c29-bf02cc2b968e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_04] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 13.25
+                    },
+                    "uuid": "dad6c5f7-6fde-4199-8e60-a79ea6a74059"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C19 on B.Cu",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 45.725
+                    },
+                    "uuid": "8727e6d1-d8b4-4131-92bb-d40fa93510e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of C19 on B.Cu",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 47.275
+                    },
+                    "uuid": "7f85adcc-7c37-4359-bd3d-646b875d990e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 61.75
+                    },
+                    "uuid": "daeabd82-3240-4845-bb67-dab80587bd00"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_11] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 59.775,
+                        "y": 63.25
+                    },
+                    "uuid": "cf762cc6-90be-4592-a2c3-112d3882889f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C105 on B.Cu",
+                    "pos": {
+                        "x": 87.98,
+                        "y": 33.2
+                    },
+                    "uuid": "48ef825d-f551-45ee-96f5-5ff682abdd92"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C105 on B.Cu",
+                    "pos": {
+                        "x": 87.02,
+                        "y": 33.2
+                    },
+                    "uuid": "0e6965a5-04c7-4f88-9627-68ea0dd364e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_05] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 36.75
+                    },
+                    "uuid": "5c2608c1-89ea-4fde-acae-ad1eac0fc32c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 38.25
+                    },
+                    "uuid": "3f367e92-84b9-4281-8466-2015bb433561"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 36.75
+                    },
+                    "uuid": "7104f402-a260-4426-8295-2d9898effaa5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_06] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 38.25
+                    },
+                    "uuid": "a6a10686-f3d3-415f-834f-cf31ed7e6f57"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of R2 on B.Cu",
+                    "pos": {
+                        "x": 54.99,
+                        "y": 48.0
+                    },
+                    "uuid": "e4a1ab3d-e0df-45fa-a83a-f80ed6eb2d03"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_07] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 36.75
+                    },
+                    "uuid": "b0996636-ce4e-4121-a4af-64dc810c8ae5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 38.25
+                    },
+                    "uuid": "4efa2078-5d96-4bec-aa1c-87ad6d0797f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C108 on B.Cu",
+                    "pos": {
+                        "x": 12.98,
+                        "y": 33.2
+                    },
+                    "uuid": "a6918d9b-9028-4352-81db-aa1610c16514"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C108 on B.Cu",
+                    "pos": {
+                        "x": 12.02,
+                        "y": 33.2
+                    },
+                    "uuid": "eae2b988-81bd-484b-88d6-3d4342d0e2c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_02] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 11.75
+                    },
+                    "uuid": "117032d4-78ff-43e2-916b-38125bed1dbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 15.225,
+                        "y": 13.25
+                    },
+                    "uuid": "44092e18-2095-4115-9134-2801d459f0b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 11.75
+                    },
+                    "uuid": "3cb5ab80-bc70-47ca-b41f-614f0dab145d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_01] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 9.775,
+                        "y": 13.25
+                    },
+                    "uuid": "80a8c5e0-b9cc-450f-ae25-745456cfc080"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C101 on B.Cu",
+                    "pos": {
+                        "x": 12.98,
+                        "y": 8.199999
+                    },
+                    "uuid": "fe5b44f1-e044-454f-969e-6a9062e895b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C101 on B.Cu",
+                    "pos": {
+                        "x": 12.02,
+                        "y": 8.199999
+                    },
+                    "uuid": "9f425531-6f1f-4ff0-ae6b-67d536618477"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C102 on B.Cu",
+                    "pos": {
+                        "x": 37.98,
+                        "y": 8.199999
+                    },
+                    "uuid": "8a4df95b-1768-4508-9fda-6bc5ef02e970"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C102 on B.Cu",
+                    "pos": {
+                        "x": 37.02,
+                        "y": 8.199999
+                    },
+                    "uuid": "6ce02a8f-2c45-49a0-98c4-e4f746d526b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_03] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 11.75
+                    },
+                    "uuid": "d9db637d-027d-4e8b-af71-1e79ec776ef6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 40.225,
+                        "y": 13.25
+                    },
+                    "uuid": "6d0bc9b5-2ae1-4437-8cc6-a2bb5229f15e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 11.75
+                    },
+                    "uuid": "0d5a4140-ea61-41d9-94a2-4988942e3275"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_02] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 13.25
+                    },
+                    "uuid": "9a45e04e-d914-48f6-857a-aaf45a590f44"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C107 on B.Cu",
+                    "pos": {
+                        "x": 37.98,
+                        "y": 33.2
+                    },
+                    "uuid": "519f51ff-05b6-4392-bc35-562edb97a61e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C107 on B.Cu",
+                    "pos": {
+                        "x": 37.02,
+                        "y": 33.2
+                    },
+                    "uuid": "4584eed8-5096-496d-ac60-cf453d9e6c52"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 36.75
+                    },
+                    "uuid": "e22dc60a-18cf-4e66-958a-96dcd330ff57"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_08] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 34.775,
+                        "y": 38.25
+                    },
+                    "uuid": "1ddd7133-ff42-4473-904a-04c401a0e1ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H1",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 25.0
+                    },
+                    "uuid": "0d506b6b-6d79-4e98-91da-7ffeed0dd970"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_14] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 88.25
+                    },
+                    "uuid": "961cb306-a8b2-4a46-b4c8-cda742f6ce64"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 84.775,
+                        "y": 86.75
+                    },
+                    "uuid": "71d6b9c6-5683-4037-b61d-5d3bb1565682"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C114 on B.Cu",
+                    "pos": {
+                        "x": 62.98,
+                        "y": 91.8
+                    },
+                    "uuid": "fe273e36-9487-422f-a1af-747130b70f41"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C114 on B.Cu",
+                    "pos": {
+                        "x": 62.02,
+                        "y": 91.8
+                    },
+                    "uuid": "3f67e057-7611-42b4-8b3a-7f3f644a5183"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 88.25
+                    },
+                    "uuid": "d9d8492e-7256-499c-b36b-34de8be57380"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_14] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 86.75
+                    },
+                    "uuid": "d0662369-c0c3-4bf2-b70f-baca046c986a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C111 on B.Cu",
+                    "pos": {
+                        "x": 62.02,
+                        "y": 66.8
+                    },
+                    "uuid": "eb7450a5-e24d-4f85-8cf1-4e0c8dba0cb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C113 on B.Cu",
+                    "pos": {
+                        "x": 87.98,
+                        "y": 91.8
+                    },
+                    "uuid": "81bf69e4-45a3-493a-8d83-7cd50d5a9b09"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C113 on B.Cu",
+                    "pos": {
+                        "x": 87.02,
+                        "y": 91.8
+                    },
+                    "uuid": "d5a9acb5-375e-483f-8ae1-2e4354f1a753"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/LED_DIN_13] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 86.75
+                    },
+                    "uuid": "08017954-1ab2-4ec1-ab5d-027d5a2f585f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 88.25
+                    },
+                    "uuid": "596519c6-05ab-447f-a840-245adb068da1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_13] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 61.75
+                    },
+                    "uuid": "eb40122d-dac6-41f4-bb1f-02bf3c51f7c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 90.225,
+                        "y": 63.25
+                    },
+                    "uuid": "ddbcd02b-7e47-4b90-af90-b1c3073c18a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C112 on B.Cu",
+                    "pos": {
+                        "x": 87.98,
+                        "y": 66.8
+                    },
+                    "uuid": "f81090f7-30b5-4de1-80ec-934f074fae25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C112 on B.Cu",
+                    "pos": {
+                        "x": 87.02,
+                        "y": 66.8
+                    },
+                    "uuid": "730ad016-283a-4236-9fe5-794d5254f53b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C111 on B.Cu",
+                    "pos": {
+                        "x": 62.98,
+                        "y": 66.8
+                    },
+                    "uuid": "ae6e0fa4-dbaa-4e29-b7bc-61006d90bd77"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C20 on B.Cu",
+                    "pos": {
+                        "x": 63.725,
+                        "y": 56.5
+                    },
+                    "uuid": "45ac746d-db6d-4658-9be5-cf60433711d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C20 on B.Cu",
+                    "pos": {
+                        "x": 63.725,
+                        "y": 56.5
+                    },
+                    "uuid": "45ac746d-db6d-4658-9be5-cf60433711d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of R1 on B.Cu",
+                    "pos": {
+                        "x": 60.51,
+                        "y": 56.5
+                    },
+                    "uuid": "a697122b-1d2d-4c06-9dcd-158d5821c83f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C20 on B.Cu",
+                    "pos": {
+                        "x": 65.275,
+                        "y": 56.5
+                    },
+                    "uuid": "83759571-ec9a-499e-a7eb-c09c13e17f07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 63.25
+                    },
+                    "uuid": "e4e17950-97dd-43a6-adfb-c0bbdc8a0554"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [/LED_DIN_12] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 65.225,
+                        "y": 61.75
+                    },
+                    "uuid": "3202138b-5725-4bf5-b0d9-6dc87894be55"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 7 [Net-(J1-Pin_1)] of U2 on B.Cu",
+                    "pos": {
+                        "x": 66.1,
+                        "y": 49.5
+                    },
+                    "uuid": "11dd12c2-7b34-4181-a0d3-ce06797a4258"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 8 [GND] of U2 on B.Cu",
+                    "pos": {
+                        "x": 66.1,
+                        "y": 50.0
+                    },
+                    "uuid": "fd4d5760-bf64-431a-b33a-2bfa00515f8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 9 [Net-(J1-Pin_2)] of U2 on B.Cu",
+                    "pos": {
+                        "x": 66.1,
+                        "y": 50.5
+                    },
+                    "uuid": "a5e53095-639b-48ca-9eff-1f4850ae2ce1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [/I2C_SCL] of U2 on B.Cu",
+                    "pos": {
+                        "x": 61.9,
+                        "y": 50.5
+                    },
+                    "uuid": "1f88a4d4-6cd4-4a8d-9b81-8e0676d9f1de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [/I2C_SDA] of U2 on B.Cu",
+                    "pos": {
+                        "x": 61.9,
+                        "y": 50.0
+                    },
+                    "uuid": "c59741a1-7800-47af-828f-706a33a7664c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 4 [unconnected-(U2-IN/TRIG-Pad4)] of U2 on B.Cu",
+                    "pos": {
+                        "x": 61.9,
+                        "y": 49.5
+                    },
+                    "uuid": "7736f8fc-1029-4cde-902a-6a645f780bc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C3 on B.Cu",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 53.02
+                    },
+                    "uuid": "82858212-9103-4cfe-8abe-8085ac821ba9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of C3 on B.Cu",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 53.98
+                    },
+                    "uuid": "938bccd2-a897-44d4-890b-bd71e9c0f7b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H4",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 75.0
+                    },
+                    "uuid": "3b4a7782-970d-4420-b0af-b61526d0412c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

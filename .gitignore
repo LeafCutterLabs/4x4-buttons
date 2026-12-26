@@ -1,0 +1,14 @@
+# KiCad lock, backup, and transient files
+*.lck
+~*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+*_netlist.xml
+
+# Temporary comparison copy & Python cache
+hardware/4x4_pico_haptic_neon/
+__pycache__/
+*.pyc
+tmp*/
